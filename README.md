@@ -1102,4 +1102,4 @@ chrome --headless --no-pdf-header-footer --print-to-pdf=docs/S950-Disk-Format.pd
 
 
 
-An ALG SOFTWARE® project.
+ALG SOFTWARE® is a registered trademark of Simon Moscrop.
